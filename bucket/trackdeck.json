@@ -1,12 +1,12 @@
 {
-  "version": "1.3.4",
-  "description": "A music player for DJs, with an RGB waveform, a live spectrum visualiser and BPM detection.",
+  "version": "1.3.5",
+  "description": "A music player for previewing and sorting tracks, with an RGB waveform, BPM and key detection and loudness analysis.",
   "homepage": "https://khoshekh-dj.github.io/trackdeck/",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/khoshekh-dj/trackdeck/releases/download/trackdeck-v1.3.4/TrackDeck-1.3.4-Windows-x64.zip",
-      "hash": "4faf045dd501bb97e336c3e86c5bf1ce719ba1dbf0d612e2d5f261d75fb204b1"
+      "url": "https://github.com/khoshekh-dj/trackdeck/releases/download/trackdeck-v1.3.5/TrackDeck-1.3.5-Windows-x64.zip",
+      "hash": "f013fef74ebc2f3058c4bce0b6c53f2d5cf6a472813615c4ae2bf89f5cb925cf"
     }
   },
   "extract_dir": "TrackDeck",
