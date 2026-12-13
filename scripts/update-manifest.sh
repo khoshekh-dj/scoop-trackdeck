@@ -13,7 +13,7 @@ cd "$(dirname "$0")/.."
 jq -n --arg version "${version}" --arg hash "${hash}" \
       --arg url "https://github.com/${repo}/releases/download/${tag}/${zip}" '{
     version: $version,
-    description: "A music player for DJs, with an RGB waveform, a live spectrum visualiser and BPM detection.",
+    description: "A music player for previewing and sorting tracks, with an RGB waveform, BPM and key detection and loudness analysis.",
     homepage: "https://khoshekh-dj.github.io/trackdeck/",
     license: "GPL-3.0-only",
     architecture: { "64bit": { url: $url, hash: $hash } },
