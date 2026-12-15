@@ -14,11 +14,14 @@ permissions:
 jobs:
   install:
     runs-on: windows-latest
+    # a hung Scoop installer fails within minutes instead of running for hours
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
         with:
           ref: main
       - name: Install Scoop
+        timeout-minutes: 10
         shell: pwsh
         run: |
           Invoke-RestMethod -Uri https://get.scoop.sh -OutFile install.ps1

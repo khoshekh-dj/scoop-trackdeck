@@ -13,13 +13,19 @@ on:
 permissions:
   contents: write
 
+# one update at a time, so two runs never race to push
+concurrency: update-manifest
+
 jobs:
   update:
     runs-on: ubuntu-latest
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
+      # the bucket as it is now, even when an old run is re-run
       - uses: actions/checkout@v5
+        with:
+          ref: main
       - name: Write the manifest
         env:
           GH_TOKEN: ${{ github.token }}
